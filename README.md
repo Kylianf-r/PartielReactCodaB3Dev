@@ -27,6 +27,11 @@ Lancer le serveur JSON :
 npm start
 ```
 
+REACT Router :
+```bash
+npm install react-router
+```
+
 ## Source :
 
 - ...
