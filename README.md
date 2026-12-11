@@ -37,12 +37,28 @@ npm install react-router
 
 ## Accessibilty
 
-Page : "/"
+### Page : "/"
+
 ![Accueil.png](Accueil.png)
-Page : "/defis"
+
+### Page : "/defis"
 ![defis.png](defis.png)
-Page : "/badges"
+
+### Page : "/badges"
 ![badge.png](badge.png)
+
+## Amélioration possible :
+
+- Améliorer la sémantique.
+- Les couleurs
+- Déplacement avec tab sur les cards
+
+## Arborescence :
+
+Dossier :
+- components : puis dossier par groupe de components
+- pages : page de notre site
+- assets : image
 
 ## Source :
 
