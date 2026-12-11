@@ -1,3 +1,15 @@
 body {
     background-color: #fbf9f0;
+    font-family: "Sora", sans-serif;
+}
+
+:focus-visible {
+    outline: 3px solid orange;
+    outline-offset: 3px;
+}
+
+.defis-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: 1rem;
 }

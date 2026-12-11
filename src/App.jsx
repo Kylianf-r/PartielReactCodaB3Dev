@@ -9,10 +9,7 @@ import Footer from "./components/layouts/Footer.jsx";
 import Header from "./components/layouts/Header.jsx";
 import DefiPage from "./pages/DefiPage.jsx";
 import BadgePage from "./pages/BadgePage.jsx";
-
-function NotFoundPage() {
-    return null;
-}
+import NotFoundPage from "./pages/NotFoundPage.jsx";
 
 export default function App() {
   //const [count, setCount] = useState(0)

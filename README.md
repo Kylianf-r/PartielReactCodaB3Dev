@@ -24,6 +24,9 @@ npm install -D json-server
 
 Lancer le serveur JSON :
 ```bash
+npx json-server db.json --port 3001
+```
+```bash
 npm start
 ```
 
