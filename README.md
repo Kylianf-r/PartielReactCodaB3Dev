@@ -21,6 +21,10 @@ DB JSON :
 ```bash
 npm install -D json-server
 ```
+Lancer REACT :
+```bash
+npm run dev
+```
 
 Lancer le serveur JSON :
 ```bash
