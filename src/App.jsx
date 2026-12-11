@@ -10,11 +10,11 @@ import Header from "./components/layouts/Header.jsx";
 import DefiPage from "./pages/DefiPage.jsx";
 import BadgePage from "./pages/BadgePage.jsx";
 import NotFoundPage from "./pages/NotFoundPage.jsx";
-import ProfilSelect from "./components/ProfilSelect.jsx";
+import ProfilSelect from "./components/buttons/ProfilSelect.jsx";
 
 export default function App() {
     const [profilActif, setProfilActif] = useState("visiteur");
-
+    const date = new Date();
     const [users, setUsers] = useState([]);
     useEffect(() => {
         fetch("http://localhost:3001/users")

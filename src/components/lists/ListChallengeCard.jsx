@@ -1,4 +1,4 @@
-import ChallengeCard from "./ChallengeCard.jsx";
+import ChallengeCard from "../cards/ChallengeCard.jsx";
 
 export default function ListChallengeCard( {challenges, search} ) {
     const recherche = search.trim().toLowerCase();
@@ -6,7 +6,7 @@ export default function ListChallengeCard( {challenges, search} ) {
         challenge.title.toLowerCase().includes(recherche)
     );
     return (
-        <section className="categorie">
+        <section className="defis-grid">
             {filteredChallenges.map((challenge) => (
                 <ChallengeCard key={challenge.id} {...challenge} />
             ))}

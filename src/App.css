@@ -1,15 +1,23 @@
+
 body {
     background-color: #fbf9f0;
     font-family: "Sora", sans-serif;
 }
 
 :focus-visible {
-    outline: 3px solid orange;
+    outline: 3px solid #e8aa4e;
     outline-offset: 3px;
 }
 
 .defis-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1rem;
+    margin-block: 1rem;
+}
+
+@media (max-width: 600px) {
+    .defis-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
 }

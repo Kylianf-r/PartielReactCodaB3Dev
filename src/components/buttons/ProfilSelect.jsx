@@ -1,7 +1,7 @@
 export default function ProfilSelect({ users, valeur, onChange }) {
     return (
         <div>
-            <label htmlFor="profil">Espace affiché</label>
+            <label htmlFor="profil">Utilisateur connecté : </label>
             <select
                 id="profil"
                 value={valeur}

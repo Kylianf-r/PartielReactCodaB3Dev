@@ -1,3 +1,5 @@
+import ProgressGaugePage from "../components/buttons/ProgressGauge.jsx";
+
 export default function HomePage({profilActif}) {
     return (
         <main className="main">
@@ -7,6 +9,7 @@ export default function HomePage({profilActif}) {
             </section>
             <section>
                 <h2>Ton défi du jour :</h2>
+                <ProgressGaugePage/>
                 <h2>Tes activités :</h2>
             </section>
         </main>

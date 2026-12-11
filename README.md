@@ -35,6 +35,17 @@ REACT Router :
 npm install react-router
 ```
 
+## Accessibilty
+
+Page : "/"
+![Accueil.png](Accueil.png)
+Page : "/defis"
+![defis.png](defis.png)
+Page : "/badges"
+![badge.png](badge.png)
+
 ## Source :
 
-- ...
+- https://www.w3schools.com/
+- https://plateforme-applicative.sas-sparka-ess.com/
+- https://github.com/Kylianf-r/LegoExercice
